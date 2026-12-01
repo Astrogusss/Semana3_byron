@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* setup e utilidades */
+
+:root {
+    --clr-primary: #2F7D57;
+    --clr-black: #1B1F1D;
+    --clr-white: #F1F4F2;
+
+    font-family: "Poppins", Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 22px;
+    color: var(--clr-black);
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    background-color: var(--clr-primary);
+    width: fit-content; /* botão do tamanho do texto */
+
+    padding: 0.75rem 1rem;
+    border-radius: 20px;
+
+    font-size: 14px;
+    color: var(--clr-white);
+    text-decoration: none;
+
+    transition: transform 150ms;
+}
+
+.btn:hover {
+    transform: scale(1.05); /* cresce o botão no hover */
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.bg-dark {
+    background-color: var(--clr-black);
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+
+    padding: 3rem 1.5rem;
+}
+
+section h2 {
+    font-size: 26px;
+    line-height: 150%;
+    font-weight: 600;
+
+    text-transform: uppercase;
+}
